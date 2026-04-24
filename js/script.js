@@ -1,6 +1,6 @@
 /*========= typing animation =========*/
 var typed = new Typed(".multiple-text", {
-  strings: ["Huỳnh Thị Kiều Thu (Matt)", "a Data Analyst", "a BI Developer", "a DB Designer"],
+  strings: ["Huỳnh Thị Kiều Thu (Aster)", "a Data Analyst", "a BI Developer", "a DB Designer"],
   startDelay: 500,
   typeSpeed: 100,
   backSpeed: 100,
@@ -109,3 +109,4 @@ ScrollReveal().reveal(".home-content h1, .about-img img", { origin: "left" });
 ScrollReveal().reveal(".home-content h3, .home-content p, .about-content", {
   origin: "right",
 });
+
